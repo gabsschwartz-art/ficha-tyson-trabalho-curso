@@ -1,0 +1,287 @@
+*, *::after, *::before {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    --corh1: rgb(219, 134, 7);
+    --corh2: rgb(224, 116, 0);
+    --corh3: rgb(158, 79, 5);
+    --corfundo: rgb(252, 235, 215);
+    --corp: rgb(12, 6, 0);
+}
+
+.geist-pixel- <uniquifier> {
+  font-family: "Geist Pixel", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "ELSH" 0;
+}
+
+.jersey-15-regular {
+  font-family: "Jersey 15", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1{
+    font-family: "Jersey 15", sans-serif;
+    font-weight: 400;
+    font-size: 45px;
+    color: var(--corh1);
+}
+
+h2{
+    font-family: "Jersey 15", sans-serif;
+    font-weight: 400;
+    font-size: 30px;
+    color: var(--corh2);
+}
+
+h3{
+    font-family: "Jersey 15", sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    color: var(--corh3);
+}
+
+h4{
+    font-family: "Geist Pixel", sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    margin-left: 15px;
+    color: var(--corp);
+}
+
+li{
+    font-family: "Geist Pixel", sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--corp);
+}
+
+p{
+    font-family: "Geist Pixel", sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--corp);
+}
+
+
+        #ty {
+            width: 13%;
+            border-radius: 5px;
+            margin-left: 5px;
+            border: 4px solid var(--corh1);
+            border-color: var(--corh2);
+            transition: 0.5s;
+        }
+
+        #ty:hover{
+            transform: scale(1.05);
+        }
+
+        #joe{
+            width: 20%;
+        }
+
+        .personagem{
+            width: 20%;
+            transition: 0.3s;
+        }
+
+        .personagem:hover{
+            transform: scale(1.2);
+        }
+
+        header{
+            text-align: center;
+            padding: 30px;
+        }
+
+        body{
+            background-color: var(--corfundo);
+            margin-left: 120px;
+            margin-right: 120px;
+            text-align: justify;
+        }
+
+        #pensamentos-body{
+margin-left: 18%;
+margin-right: 18%;}
+
+.left{
+    border-right: 4px solid;
+    border-color: var(--corh2);
+    padding-right: 30px;
+
+    border-left: 4px solid;
+    border-color: var(--corh2);
+    padding-left: 35px;
+    margin-left: 30px;
+}
+
+.direita{
+    border-left: 4px solid;
+    border-color: var(--corh2);
+    padding-left: 35px;
+
+    border-right: 4px solid;
+    border-color: var(--corh2);
+    margin-right: 30px;
+    padding-right: 35px;
+}
+
+.botao{
+    background-color: var(--corh2);
+    display: flex;
+    justify-content: space-evenly;
+    padding: 13px 16px;
+    border-radius: 8px;
+    color: var(--corfundo);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 12px;
+    transition: 0.5s;
+}
+
+.botao:hover{
+    transform: scale(1.1);
+    background-color: var(--corh3);
+}
+
+.voltar{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+    margin-bottom: 70px;
+}
+
+a  {
+    font-family: "Geist Pixel", sans-serif;
+}
+
+.gaia2{
+    background-color: var(--corh2);
+    display: flex;
+    justify-content: space-evenly;
+    padding: 13px 16px;
+    border-radius: 8px;
+    color: var(--corfundo);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 12px;
+    transition: 0.5s;
+}
+
+.gaia2:hover{
+    transform: scale(1.1);
+    background-color: var(--corh3);
+}
+
+.gaia{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border-top: 4px solid;
+    border-bottom: 4px solid;
+    border-color: var(--corh1);
+    padding: 15px;
+}
+
+.introducao{
+    border-left: 4px solid;
+    border-color: var(--corh1);
+    margin-left: 15px;
+    padding: 0px 0px 0px 15px;
+
+}
+
+#inicio p,h1,h2,h4,h5{
+    padding-top: 5px;
+    padding-bottom: 2px;
+}
+
+#inicio h3{
+    padding-top: 15px;
+    padding-bottom: 2px;
+}
+
+.entrevista h3{
+margin-left: 30px;
+padding-top: 15px;
+}
+
+.entrevista p{
+    padding-bottom: 2px;
+    margin-left: 30px;
+    padding-top: 5px;
+}
+
+#inicio p{
+margin-left: 30px;
+}
+
+
+#levi{
+    margin-bottom: 40px;
+
+}
+
+footer{
+    font-family: "Geist Pixel", sans-serif;
+    display: flex;
+    justify-content: space-evenly;
+    color: var(--corh3);
+    padding-bottom: 10px;
+}
+
+.pais{
+    background-color: var(--corh2);
+    justify-content: space-evenly;
+    padding: 13px 16px;
+    border-radius: 8px;
+    color: var(--corfundo);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 12px;
+    transition: 0.5s; 
+}
+
+.pais:hover{
+    transform: scale(1.1);
+    background-color: var(--corh3);
+}
+
+#filiacao{
+    display: flex;
+    justify-content: ;
+    border-color: var(--corh1);
+    padding: 10px 0px;
+    gap: 10px;
+    }
+
+.mochila{
+    text-decoration: none;
+    color: var(--corh3);
+}
+
+.texto-maluco{
+    margin: 35px;
+}
+
+.hero {
+    margin-top: 15px;
+    background: linear-gradient(rgba(216, 109, 38, 0.397), rgb(247, 236, 221)), url(img/banner.jpeg) center / cover no-repeat;
+    height:          420px;
+    display:         flex;
+    align-items:     center;
+    justify-content: center;
+    color:           antiquewhite;
+    text-align:      center;
+    padding:         20px;
+}
